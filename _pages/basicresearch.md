@@ -23,7 +23,7 @@ Our primary focus is basic research (also called fundamental research), which is
 
 However, that hardly convinces the skeptics. Much has been written about the value of basic research, so instead of repeating these arguments, here is a list of articles on this topic:
 
-- If you are here, you probably think *value = $$$*. To avoid wasting your valuable time, here are two estimations of monetary value of basic research:
+- Two estimations of monetary value of basic research:
   - [A 1979 article](https://garfield.library.upenn.edu/essays/v4p285y1979-80.pdf)
   - [A blog post from International Monetary Fund (IMF)]( https://www.imf.org/en/Blogs/Articles/2021/10/06/blog-ch3-weo-why-basic-science-matters-for-economic-growth)
 
