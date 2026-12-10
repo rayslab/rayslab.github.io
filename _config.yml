@@ -5,9 +5,9 @@
 title: Navigation and Neuro-simulation Lab
 first_name: Subhasis
 last_name: Ray
-email: lastname dot firstname at gmail
+email: subhasis.ray@tcgcrest.org
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Ray Lab Website
+  Navigation and Neuro-simulation Lab at CHINTA, TCG CREST, Kolkata, India: insect multisensory navigation, computational neuroscience, and the MOOSE simulator.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -16,7 +16,7 @@ keywords: >
   electrophysiology, neural modeling, spatial cognition, behavioral neuroscience
 
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️  # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: logo_bug_small_2.png  # favicon image in /assets/img/
 
 url: https://rayslab.github.io # the base hostname & protocol for your site
 baseurl:  # the subpath of your site, e.g. /blog/
@@ -362,9 +362,9 @@ jekyll-diagrams:
 # -----------------------------------------------------------------------------
 
 enable_google_analytics:    true  # enables google analytics
-enable_cronitor_analytics: true  # enables cronitor RUM analytics
-enable_google_verification: true  # enables google site verification
-enable_bing_verification:   true  # enables bing site verification
+enable_cronitor_analytics: false # enables cronitor RUM analytics
+enable_google_verification: false # enables google site verification
+enable_bing_verification:   false # enables bing site verification
 enable_masonry:             true   # enables automatic project cards arrangement
 enable_math:                true   # enables math typesetting (uses MathJax)
 enable_tooltips:            true  # enables automatic tooltip links generated

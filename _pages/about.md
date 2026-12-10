@@ -7,6 +7,7 @@ subtitle: >
 profile:
   align: left
   image: img_4132_2048px.png
+  alt: An insect resting on an open hand
   image_circular: true # crops the image to make it circular
 
 news: false  # includes a list of news items
@@ -62,7 +63,7 @@ Software development and community activities for MOOSE are supported by a CZI E
            margin-left: auto;
            margin-right: auto;
            width: 100%;"
-		   src="../assets/img/TCG_skyline_small.png"
+		   src="../assets/img/TCG_skyline_small.jpg"
 		   alt="Kolkata Skyline from TCG CREST Building" class="center">
 
 *<small style="text-align:center;">Kolkata Skyline from TCG CREST Building</small>*

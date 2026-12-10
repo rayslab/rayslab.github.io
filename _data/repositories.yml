@@ -1,14 +1,18 @@
-github_users:
-  - ashxhuman
-  - GauthamD99
-  - Jayesh251
-  - subhacom
-
+# Static repository cards (rendered by _includes/repository/repo.html).
+# Replaces the github-readme-stats service, which is frequently rate-limited.
 github_repos:
-  - MooseNeuro/moose-core
-  - MooseNeuro/moose-notebooks
-  - MooseNeuro/moose-examples
-  - subhacom/argos
-  - nsdf/nsdf
-
-  
+  - repo: MooseNeuro/moose-core
+    description: Core of the MOOSE multiscale simulator, with C++ base code and the Python interface.
+    language: C++, Python
+  - repo: MooseNeuro/moose-notebooks
+    description: Jupyter notebooks with hands-on tutorials on modelling with MOOSE.
+    language: Jupyter Notebook
+  - repo: MooseNeuro/moose-examples
+    description: Example scripts, demos and tutorials for MOOSE.
+    language: Python
+  - repo: subhacom/argos
+    description: Argos, a toolkit with a graphical interface for tracking multiple animals in videos and reviewing the tracks.
+    language: Python
+  - repo: nsdf/nsdf
+    description: NSDF, an HDF5-based format for storing neuroscience simulation data.
+    language: Python

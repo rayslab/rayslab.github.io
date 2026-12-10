@@ -12,7 +12,7 @@ layout: page
               <img src="{{ item.image | prepend: 'assets/img/' | relative_url }}"
                    class="img-fluid rounded"
                    style="width: 100%; height: auto; object-fit: cover;"
-                   alt="{{ item.image }}">
+                   alt="{{ item.alt | default: 'Lab group photo' }}">
             {% endfor %}
           </div>
           {% endif %}
@@ -33,7 +33,7 @@ layout: page
               {% include figure.html
               path=profile_image_path
               class=profile_image_class
-              alt=profile.image -%}
+              alt=profile.alt -%}
             {% endif -%}
             {%- if profile.more_info %}
             <div class="more-info">
