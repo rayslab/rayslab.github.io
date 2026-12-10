@@ -43,7 +43,7 @@ Our research activities have the following technical subcomponents:
 
 2. Computational work
    1. Developing computational/mathematical models of neurons, brain networks, and simulating them with various parameter settings. These simulation experiments can give theoretical insight into how the brain works.
-   2. Developing simulation tool: We are actively working on [the MOOSE simulator](https://mooseneuro.github.io) to add features and documentation, and make it easy to use for both students and researchers.
+   2. Software tools for neuroscience research and education: We are actively working on [the MOOSE simulator](https://mooseneuro.org) to add features and documentation, and make it easy to use for both students and researchers. We host and maintain the [jardesigner server](https://jardesigner.org), a web-based user interface created by [Upi Bhalla](https://www.ncbs.res.in/faculty/bhalla/) for setting up and running multi-scale simulations in systems biology and neuroscience using MOOSE as the backend. This is a free educational resource and everybody is welcome to try it for learning and exploring neuroscience. We have been using it successfully for hands-on training in computational neuroscience.
    3. Other software tools: We also maintain several free and open source software tools like [argos](https://github.com/subhacom/argos) for tracking multiple animals/objects, [nsdf](https://github.com/nsdf/nsdf) for storing neuroscience simulation data, etc.
 
 <div style="clear: both;"></div>
