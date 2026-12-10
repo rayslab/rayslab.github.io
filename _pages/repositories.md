@@ -9,6 +9,8 @@ nav_order: 80
 
 "Telling a programmer there’s already a library to do X is like telling a songwriter there’s already a song about love." — Pete Cordell
 
+"Good programmers know what to write. Great ones know what to rewrite (and reuse)." - Eric S. Raymond (Rule # 2 in the Cathedral and the Bazaar)
+
 ## GitHub Repositories
 
 {% if site.data.repositories.github_repos %}
