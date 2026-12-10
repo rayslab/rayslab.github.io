@@ -15,7 +15,7 @@ nav_order: 60
 <br>
 *-- Heinrich Hertz*,
 <br>
-*when asked about the use of his experimental demonstration of electromagnetic waves. Yet, the modern world of technology, including the little electronci device which you may be reading this on, is built on Maxwell and Hertz' "useless" research*
+*when asked about the use of his experimental demonstration of electromagnetic waves. Yet, the modern world of technology, including the little electronic device which you may be reading this on, is built on Maxwell and Hertz' "useless" research*
 </p>
 ----
 

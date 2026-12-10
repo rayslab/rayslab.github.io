@@ -8,7 +8,7 @@ nav_order: 40
 ---
 ## At CHINTA, TCG CREST
 - 2026, Spring: Computational Neuroscience (PhD)
-- 2026, 2025, Autumn: Fundamental of Neuroscience (Basic Neurophysiology module) (PhD)
+- 2026, 2025, Autumn: Fundamentals of Neuroscience (Basic Neurophysiology module) (PhD)
 - 2026, 2025, 2024: [CAMP (Computational Approaches to Memory and Plasticity) Summer School](https://camp.iiserpune.ac.in/) at IISER, Pune, India
 
 ## At Plaksha University
